@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap");
+
+.day1-inter {
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.day1-jakarta {
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Anthropic / Claude editorial serif stack */
+.day1-serif {
+  font-family: "Copernicus", "Tiempos Text", "Source Serif 4", Charter, "Bitstream Charter", Georgia, serif;
+}
+
+@keyframes day1-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.day1-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: day1-marquee 28s linear infinite;
+  will-change: transform;
+}
+
+@keyframes day1-rail-glide {
+
+  0%,
+  100% {
+    transform: translateY(0%);
+    opacity: 0.35;
+  }
+
+  50% {
+    transform: translateY(220%);
+    opacity: 1;
+  }
+}
+
+.day1-rail-bead {
+  animation: day1-rail-glide 4.6s ease-in-out infinite;
+}
