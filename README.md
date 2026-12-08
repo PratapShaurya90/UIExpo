@@ -1,2 +1,2 @@
 # UIExpo
-Converting AI Slops Pages - Modern UI Pages
+Converting AI Slop Pages - Modern UI Pages
